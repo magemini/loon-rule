@@ -1,0 +1,66 @@
+{
+  "note": "Direct links contain a content hash and are only shown on MagicRule after human verification. Refresh a link here when index.json marks the rule needs_link_refresh.",
+  "rules": [
+    {
+      "name": "Advertising",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Advertising_rules_92f7f17d8451b74a.list"
+    },
+    {
+      "name": "Google",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Google_rules_0804a8c31c599a1e.list"
+    },
+    {
+      "name": "Gemini",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Gemini_rules_8da136e527c6fa11.list"
+    },
+    {
+      "name": "AppleIntelligence",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/AppleIntelligence_rules_34a35d75e35ebe12.list"
+    },
+    {
+      "name": "Apple",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Apple_rules_50be57f093bd1fff.list"
+    },
+    {
+      "name": "OpenAI",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/OpenAI_rules_f362ba1006ae0e0c.list"
+    },
+    {
+      "name": "Netflix",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Netflix_rules_56d52a775e1c2240.list"
+    },
+    {
+      "name": "GlobalMedia",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/GlobalMedia_rules_cbbbcb6dca56af83.list"
+    },
+    {
+      "name": "WeChat",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/WeChat_rules_5a1a50742ab40ca3.list"
+    },
+    {
+      "name": "CHT",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/CHT_rules_9e67ea88c2a4ab78.list"
+    },
+    {
+      "name": "Line",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Line_rules_bf3cac1cf2642523.list"
+    },
+    {
+      "name": "PayPal",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/PayPal_rules_e33777c2ef792abd.list"
+    },
+    {
+      "name": "China",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/China_rules_25adbc0394103807.list"
+    },
+    {
+      "name": "BiliBili",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/BiliBili_rules_2465ea6448cc4fe0.list"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/GitHub_rules_02fb1aed89680882.list"
+    }
+  ],
+  "source": "https://magicrule.pages.dev/#/c/Loon"
+}
