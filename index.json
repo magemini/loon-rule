@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:27:12.995606+00:00",
+  "generated_at": "2026-12-26T12:27:17.343363+00:00",
   "source": "https://magicrule.pages.dev/#/c/Loon",
   "rules": [
     {
@@ -7,10 +7,10 @@
       "chinese_name": "去广告",
       "file": "rules/Advertising.list",
       "upstream_url": "https://magicrule.pages.dev/data/_shared/artifacts/Advertising_rules_92f7f17d8451b74a.list",
-      "index_total_line_count": 258841,
-      "index_rule_updated_at": "2026-12-25T14:52:29+08:00",
-      "content_sha256": "058a8d4f3167f96a81a56a40fcf416c76039f20525c899a36445cba722d4b29c",
-      "content_index_updated_at": "2026-12-25T14:52:29+08:00",
+      "index_total_line_count": 259052,
+      "index_rule_updated_at": "2026-12-25T23:21:29+08:00",
+      "content_sha256": "51d86393e5733a9f9e76800be07e6a750b956a209cfb4f710ae3b09d869898dc",
+      "content_index_updated_at": "2026-12-25T23:21:29+08:00",
       "needs_link_refresh": false,
       "status": "ok"
     },
@@ -151,10 +151,10 @@
       "chinese_name": "中国",
       "file": "rules/China.list",
       "upstream_url": "https://magicrule.pages.dev/data/_shared/artifacts/China_rules_25adbc0394103807.list",
-      "index_total_line_count": 10369,
-      "index_rule_updated_at": "2026-12-25T08:48:58+08:00",
-      "content_sha256": "5997e3b24c166462f9e2deb21338a76913d86c444a91500ae3a591dfaa5cd726",
-      "content_index_updated_at": "2026-12-25T08:48:58+08:00",
+      "index_total_line_count": 10371,
+      "index_rule_updated_at": "2026-12-26T00:50:46+08:00",
+      "content_sha256": "cb45f9bdbf8b9f28612d2c6502ce5075d1f59872fbebc5abc2a8538e972a283e",
+      "content_index_updated_at": "2026-12-26T00:50:46+08:00",
       "needs_link_refresh": false,
       "status": "ok"
     },
